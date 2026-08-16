@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Show / Hide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="password-card">
+    <div class="lock-icon">🔐</div>
+    <h1>Secure Access</h1>
+    <p class="subtitle">Enter your password to continue</p>
+
+    <div class="input-group">
+      <input type="password" id="password" placeholder=" ">
+      <label for="password">Password</label>
+      <button id="togglePassword" type="button">👁</button>
+    </div>
+
+    <div class="strength">
+      <div class="strength-info">
+        <span>Password Strength</span>
+        <span id="strengthText">Strong</span>
+      </div>
+
+      <div class="strength-bar">
+        <span></span>
+      </div>
+    </div>
+
+    <button class="show-btn" id="showPassword">Show Password</button>
+    <p class="secure-text">🔒 Your password is private & secure</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
